@@ -1,0 +1,10 @@
+---
+title: "Genetic analysis to support co-manager regulatory consultations"
+author: "Tyler McCraney, Northwest Indian Fisheries Commission"
+output: github_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(message=FALSE, warning=FALSE)
+```
+
